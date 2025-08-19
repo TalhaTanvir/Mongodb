@@ -1,0 +1,33 @@
+# Node modules (dependencies ka folder)
+node_modules/
+
+# Environment variables (important secrets)
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage reports (testing tools ka output)
+coverage/
+
+# Build output (agar tum build karte ho)
+dist/
+build/
+
+# OS/system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
